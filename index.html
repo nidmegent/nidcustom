@@ -478,5 +478,11 @@ Observer Xは、Riot Gamesが所有する素材を使用し、同社が定める
 </div>
 </footer>
 <script src="script.js"></script>
+<script type="module">
+    import { db, auth } from "./js/firebase.js";
+
+    console.log("Firestore:", db);
+    console.log("Authentication:", auth);
+</script>
 </body>
 </html>
